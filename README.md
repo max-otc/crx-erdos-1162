@@ -44,6 +44,10 @@ The full build of the 11 files (2,211 lines) took about 25 minutes on one machin
 `Statement.lean` (definitions, the two hypotheses, the statements), `Lower.lean` (lower bound), `HomCount.lean` (homomorphism counts), `KP.lean` (Kovács–Praeger, section form), `Section.lean`, `Goursat.lean`, `Embed.lean`, `Peel.lean` (block-by-block count), `BlockCount.lean`, `Upper.lean` (Proposition 8.7 applied to the property |G| ≤ 2^(xN)), `Main.lean` (the limit).
 
 
+## Paper (draft)
+
+`paper/erdos-1162-draft-2026-12-05.pdf`: draft of 5 December 2026, not yet refereed. It proves the lower-tail law above, an explicit lower bound for the number of subgroups of typical order, and, assuming the upper half of Sarid's count of subgroups, that log₂|H| = 3n/8 + O(√n) with probability tending to 1. Authors: Max Guillabert and C. Camelo (University of Warwick).
+
 ## License
 
 Apache License 2.0 (see `LICENSE`). The definition of f in `Erdos1162b/Statement.lean` is copied from [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) (Apache-2.0, © The Formal Conjectures Authors).
